@@ -15,6 +15,7 @@ Edit this wiki and help us out!
 (These are mostly defunct, but worth checking out)
 
 ### Groups and Mailing List for Related Fields
+[GBHGIS Mailing List discussing Great Britain Historical GIS](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=GBHGIS)
 
 ### Genealogy Technology Political Resources
 * Open Genealogy Alliance (UK)
