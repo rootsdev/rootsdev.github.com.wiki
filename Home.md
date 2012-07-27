@@ -1,6 +1,6 @@
 Welcome to the RootsDev wiki!
 
-[History of RootsDev]
+[History of RootsDev][HistoryOfRootsDev]
 
 Edit this wiki and help us out!
 
