@@ -13,9 +13,12 @@ Edit this wiki and help us out!
 
 ### Genealogy Technology Groups and Mailing Lists
 (These are mostly defunct, but worth checking out)
+* [BeyondGen Google Group](https://groups.google.com/forum/?fromgroups#!forum/beyondgen) (Defunct: "a place to talk about things like innovation, genealogy data models, user interfaces, interoperability, new software and sites, and so on")
+* 
 
 ### Groups and Mailing List for Related Fields
-[GBHGIS Mailing List discussing Great Britain Historical GIS](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=GBHGIS)
+* [history-GIS list discussing historical GIS](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=history-GIS)
+* [GBHGIS Mailing List discussing Great Britain Historical GIS](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=GBHGIS)
 
 ### Genealogy Technology Political Resources
 * Open Genealogy Alliance (UK)
