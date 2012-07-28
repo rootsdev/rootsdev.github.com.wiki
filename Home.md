@@ -13,7 +13,7 @@ Edit this wiki and help us out!
 * FreeUKGen
 
 ### Genealogy APIs
-* [FamilySearch API](https://devnet.familysearch.org/)
+* [FamilySearch API](https://sandbox.familysearch.org/platform)
 
 ### Genealogy Standards and Standards Groups
 * [FHISO](http://fhiso.org/)
