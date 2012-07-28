@@ -18,8 +18,8 @@ Edit this wiki and help us out!
 ### Genealogy Standards and Standards Groups
 * [FHISO](http://fhiso.org/)
 * [schema.org/historical-data](http://historical-data.org/) (microformat)
-* GEDCOM
-* GEDCOMX
+* [GEDCOM](https://https://devnet.familysearch.org/docs/gedcom/gedcom)
+* [GEDCOMX](https://gedcomx.org)
 
 ### Genealogy Technology Groups and Mailing Lists
 (These are mostly defunct, but their archives are worth checking out)
