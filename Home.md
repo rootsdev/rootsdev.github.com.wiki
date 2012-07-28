@@ -13,6 +13,13 @@ Edit this wiki and help us out!
 * FreeUKGen
 
 ### Genealogy APIs
+* FamilySearch API
+
+### Genealogy Standards and Standards Groups
+* FHOSI
+* schema.org/historical-data (microformat)
+* GEDCOM
+* GEDCOMX
 
 ### Genealogy Technology Groups and Mailing Lists
 (These are mostly defunct, but their archives are worth checking out)
