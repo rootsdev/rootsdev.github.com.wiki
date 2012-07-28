@@ -13,7 +13,7 @@ Edit this wiki and help us out!
 * FreeUKGen
 
 ### Genealogy APIs
-* FamilySearch API
+* [FamilySearch API](https://devnet.familysearch.org/)
 
 ### Genealogy Standards and Standards Groups
 * FHOSI
@@ -27,6 +27,7 @@ Edit this wiki and help us out!
 * [Evidentiary Document Model Google Group](https://groups.google.com/forum/?fromgroups#!forum/evidentiary-document-model) (Defunct)
 * [History and Genealogy Semantics Working Group](https://groups.google.com/forum/?fromgroups#!forum/history-and-genealogy-semantics-wg) (Defunct)
 * [Open Ancestry Google Group](https://groups.google.com/forum/?fromgroups#!forum/open-ancestry) (Defunct)
+* [FSDN](https://devnet.familysearch.org/faq/fsdn-e-mail-list)
 
 ### Groups and Mailing List for Related Fields
 * [history-GIS list discussing historical GIS](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=history-GIS)
