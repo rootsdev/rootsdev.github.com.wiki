@@ -16,7 +16,7 @@ Edit this wiki and help us out!
 * [FamilySearch API](https://devnet.familysearch.org/)
 
 ### Genealogy Standards and Standards Groups
-* FHOSI
+* [FHISO](http://fhiso.org/)
 * schema.org/historical-data (microformat)
 * GEDCOM
 * GEDCOMX
