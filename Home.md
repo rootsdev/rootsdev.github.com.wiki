@@ -17,7 +17,7 @@ Edit this wiki and help us out!
 
 ### Genealogy Standards and Standards Groups
 * [FHISO](http://fhiso.org/)
-* schema.org/historical-data (microformat)
+* [schema.org/historical-data](http://historical-data.org/) (microformat)
 * GEDCOM
 * GEDCOMX
 
