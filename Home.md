@@ -36,8 +36,8 @@ Inactive Lists (These are mostly defunct, but their archives are worth checking 
 * [GBHGIS Mailing List discussing Great Britain Historical GIS](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=GBHGIS)
 
 ### Genealogy Technology Political Resources
-* Open Genealogy Alliance (UK)
-* Open Digitization Project (UK)
-* Save the SSI (US)
+* [Open Genealogy Alliance (UK)](http://www.opengenalliance.org/)
+* [Open Digitization Project](http://www.earlham.edu/~peters/fos/newsletter/07-02-09.htm#digitization)
+* [Save the SSDI (USA)](http://ancestryinsider.blogspot.com/2012/02/help-save-ssdi.html)
 
 ### Genealogy Developer Blogs
