@@ -1,3 +1,3 @@
-RootsDev spun off of a conversation on the Family Search Developer Network mailing list.  One developer suggested that we needed a community, another suggested we needed standard, another suggested we needed to rally behind an open-source project, and yet another just wanted a place to discuss development practices in the family history domain.
+RootsDev spun off of a conversation on the Family Search Developer Network mailing list.  One developer suggested that we needed a community, another suggested we needed standards, another suggested we needed to rally behind an open-source project, and yet another just wanted a place to discuss development practices in the family history domain.
 
 Eventually we created RootsDev, modelled on the successful community of library programmers at [#code4lib](http://code4lib.org/).
