@@ -31,6 +31,7 @@ Inactive Lists (These are mostly defunct, but their archives are worth checking 
 * [Evidentiary Document Model Google Group](https://groups.google.com/forum/?fromgroups#!forum/evidentiary-document-model) (Defunct)
 * [History and Genealogy Semantics Working Group](https://groups.google.com/forum/?fromgroups#!forum/history-and-genealogy-semantics-wg) (Defunct)
 * [Open Ancestry Google Group](https://groups.google.com/forum/?fromgroups#!forum/open-ancestry) (Defunct)
+* [GEDCOM-L](http://www.lsoft.com/scripts/wl.exe?SL1=GEDCOM-L&H=LISTSERV.NODAK.EDU)
 
 ### Groups and Mailing List for Related Fields
 * [history-GIS list discussing historical GIS](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=history-GIS)
