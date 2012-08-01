@@ -14,7 +14,7 @@ Edit this wiki and help us out!
 * [Names](https://github.com/DallanQ/Names)
 * [Gedcom](https://github.com/DallanQ/Gedcom)
 * FamilySearch login boilerplate: [client](https://github.com/DallanQ/familysearch-boilerplate-client) and [server](https://github.com/DallanQ/familysearch-boilerplate-server)
-* FreeUKGen
+* [FreeUKGen](https://github.com/FreeUKGen)
 
 ### Genealogy APIs
 * [FamilySearch API](https://sandbox.familysearch.org/platform)
@@ -31,13 +31,13 @@ Edit this wiki and help us out!
 Active Lists
 * [FSDN](https://devnet.familysearch.org/faq/fsdn-e-mail-list)
 * [GEDCOM-L](http://www.lsoft.com/scripts/wl.exe?SL1=GEDCOM-L&H=LISTSERV.NODAK.EDU) [(archives)](https://listserv.nodak.edu/cgi-bin/wa.exe?A0=gedcom-l)
+* [LifeLines list server](http://listserv.nodak.edu/archives/lines-l.html) 
 
 Inactive Lists (These are mostly defunct, but their archives are worth checking out)
 * [BeyondGen Google Group](https://groups.google.com/forum/?fromgroups#!forum/beyondgen) (Defunct: "a place to talk about things like innovation, genealogy data models, user interfaces, interoperability, new software and sites, and so on")
 * [Evidentiary Document Model Google Group](https://groups.google.com/forum/?fromgroups#!forum/evidentiary-document-model) (Defunct)
 * [History and Genealogy Semantics Working Group](https://groups.google.com/forum/?fromgroups#!forum/history-and-genealogy-semantics-wg) (Defunct)
 * [Open Ancestry Google Group](https://groups.google.com/forum/?fromgroups#!forum/open-ancestry) (Defunct)
-* [LifeLines list server](http://listserv.nodak.edu/archives/lines-l.html) 
 
 ### Groups and Mailing List for Related Fields
 * [history-GIS list discussing historical GIS](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=history-GIS)
