@@ -9,7 +9,9 @@ Edit this wiki and help us out!
 * [Gedcom-Web-View](https://github.com/cmosher01/Gedcom-Web-View/)
 
 ### Open Source Genealogy Projects
-* Places
+* [Places](https://github.com/DallanQ/Places)
+* [Names](https://github.com/DallanQ/Names)
+* [Gedcom](https://github.com/DallanQ/Gedcom)
 * FreeUKGen
 
 ### Genealogy APIs
