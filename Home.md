@@ -12,6 +12,7 @@ Edit this wiki and help us out!
 * [Places](https://github.com/DallanQ/Places)
 * [Names](https://github.com/DallanQ/Names)
 * [Gedcom](https://github.com/DallanQ/Gedcom)
+* FamilySearch login boilerplate: [client](https://github.com/DallanQ/familysearch-boilerplate-client) and [server](https://github.com/DallanQ/familysearch-boilerplate-server)
 * FreeUKGen
 
 ### Genealogy APIs
