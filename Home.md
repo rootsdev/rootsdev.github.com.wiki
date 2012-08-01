@@ -7,6 +7,7 @@ Edit this wiki and help us out!
 ### Open Source Family Tree Projects
 * [Gramps](http://gramps-project.org/)
 * [Gedcom-Web-View](https://github.com/cmosher01/Gedcom-Web-View/)
+* [LifeLines](http://lifelines.sourceforge.net/)
 
 ### Open Source Genealogy Projects
 * [Places](https://github.com/DallanQ/Places)
@@ -17,6 +18,7 @@ Edit this wiki and help us out!
 
 ### Genealogy APIs
 * [FamilySearch API](https://sandbox.familysearch.org/platform)
+* [Geni.com API](http://www.geni.com/platform/developer/help)
 
 ### Genealogy Standards and Standards Groups
 * [FHISO](http://fhiso.org/)
@@ -35,6 +37,7 @@ Inactive Lists (These are mostly defunct, but their archives are worth checking 
 * [History and Genealogy Semantics Working Group](https://groups.google.com/forum/?fromgroups#!forum/history-and-genealogy-semantics-wg) (Defunct)
 * [Open Ancestry Google Group](https://groups.google.com/forum/?fromgroups#!forum/open-ancestry) (Defunct)
 * [GEDCOM-L](http://www.lsoft.com/scripts/wl.exe?SL1=GEDCOM-L&H=LISTSERV.NODAK.EDU)
+* [LifeLines list server](http://listserv.nodak.edu/archives/lines-l.html)
 
 ### Groups and Mailing List for Related Fields
 * [history-GIS list discussing historical GIS](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=history-GIS)
