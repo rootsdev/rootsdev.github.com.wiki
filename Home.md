@@ -51,3 +51,4 @@ Inactive Lists (These are mostly defunct, but their archives are worth checking 
 * [Save the SSDI (USA)](http://ancestryinsider.blogspot.com/2012/02/help-save-ssdi.html)
 
 ### Genealogy Developer Blogs
+* [Taking Genealogy to the Common Person ](http://eatslikeahuman.blogspot.nl/)
