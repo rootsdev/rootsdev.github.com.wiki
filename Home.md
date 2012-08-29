@@ -8,6 +8,7 @@ Edit this wiki and help us out!
 * [Gedcom-Web-View](https://github.com/cmosher01/Gedcom-Web-View/)
 * [Geneweb](http://opensource.geneanet.org/projects/geneweb)
 * [Gramps](http://gramps-project.org/)
+* [HuMo-gen](http://www.humo-gen.com/software/)
 * [LifeLines](http://lifelines.sourceforge.net/)
 * [webtrees](http://webtrees.net/index.php)
 
@@ -22,6 +23,7 @@ Edit this wiki and help us out!
 ### Genealogy APIs
 * [FamilySearch API](https://sandbox.familysearch.org/platform)
 * [Geni.com API](http://www.geni.com/platform/developer/help)
+* [MyHeritage Family Graph API](http://www.familygraph.com/)
 
 ### Genealogy Standards and Standards Groups
 * [FHISO](http://fhiso.org/)
