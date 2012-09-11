@@ -34,6 +34,7 @@ Edit this wiki and help us out!
 
 ### Genealogy Technology Groups and Mailing Lists
 Active Lists
+* [RootsDev](https://groups.google.com/forum/?fromgroups#!forum/rootsdev)
 * [FSDN](https://devnet.familysearch.org/faq/fsdn-e-mail-list)
 * [GEDCOM-L](http://www.lsoft.com/scripts/wl.exe?SL1=GEDCOM-L&H=LISTSERV.NODAK.EDU) [(archives)](https://listserv.nodak.edu/cgi-bin/wa.exe?A0=gedcom-l)
 * [LifeLines list server](http://listserv.nodak.edu/archives/lines-l.html) 
