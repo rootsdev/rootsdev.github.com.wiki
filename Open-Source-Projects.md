@@ -11,10 +11,10 @@ Currently, these are mostly external links. We may add some developer-oriented d
 * [webtrees](http://webtrees.net/index.php)
 
 ### Open Source Genealogy Projects
-* [Places](https://github.com/DallanQ/Places)
-* [Names](https://github.com/DallanQ/Names)
-* [Gedcom](https://github.com/DallanQ/Gedcom)
 * FamilySearch login boilerplate: [client](https://github.com/DallanQ/familysearch-boilerplate-client) and [server](https://github.com/DallanQ/familysearch-boilerplate-server)
 * [FreeUKGen](https://github.com/FreeUKGen)
+* [Gedcom](https://github.com/DallanQ/Gedcom)
 * [LeafSeek](http://www.LeafSeek.com) - an open source toolkit for building genealogical and historical record search engines, based on Apache Solr (back-end) and Solarium/PHP/HTML/CSS/jQuery (front-end)
-
+* [Names](https://github.com/DallanQ/Names)
+* [Open Gravestones](https://github.com/trobbins/Open-Gravestones) - open burial/cemetery data
+* [Places](https://github.com/DallanQ/Places)
