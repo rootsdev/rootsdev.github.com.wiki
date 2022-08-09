@@ -17,4 +17,4 @@ Currently, these are mostly external links. We may add some developer-oriented d
 * [LeafSeek](http://www.LeafSeek.com) - an open source toolkit for building genealogical and historical record search engines, based on Apache Solr (back-end) and Solarium/PHP/HTML/CSS/jQuery (front-end)
 * [Names](https://github.com/DallanQ/Names)
 * [Open Gravestones](https://github.com/trobbins/Open-Gravestones) - open burial/cemetery data
-* [Places](https://github.com/DallanQ/Places)
+* [Places](https://github.com/DallanQ/Places) - stale link
